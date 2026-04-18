@@ -5,7 +5,6 @@
   "dependencies": [
 	"magic-enum",
 	"nlohmann-json",
-	"cpr",
-	"imgui"
+	"cpr"
   ]
 }
