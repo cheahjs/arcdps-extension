@@ -80,15 +80,6 @@
     <ClCompile Include="Singleton.cpp" />
     <ClCompile Include="UpdateChecker.cpp" />
     <ClCompile Include="UpdateCheckerBase.cpp" />
-    <ClCompile Include="Widgets.cpp" />
-    <ClCompile Include="windows\demo\DemoKeyBindComponent.cpp" />
-    <ClCompile Include="windows\demo\DemoPositioningComponent.cpp" />
-    <ClCompile Include="windows\demo\DemoTable.cpp" />
-    <ClCompile Include="windows\demo\DemoTableWindow.cpp" />
-    <ClCompile Include="windows\demo\DemoWindow.cpp" />
-    <ClCompile Include="windows\KeyBindComponent.cpp" />
-    <ClCompile Include="windows\MainWindow.cpp" />
-    <ClCompile Include="windows\PositioningComponent.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CombatEventHandler.h" />
