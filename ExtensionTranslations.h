@@ -257,8 +257,8 @@ constexpr auto EXTENSION_TRANSLATION_SPANISH = std::to_array({
 	u8"Mostrar la cabecera con texto en lugar de imágenes", // ET_SettingsShowHeaderText
  });
 
-#if __has_include("magic_enum.hpp")
-#include <magic_enum.hpp>
+#if __has_include(<magic_enum/magic_enum.hpp>)
+#include <magic_enum/magic_enum.hpp>
 static_assert(EXTENSION_TRANSLATION_ENGLISH.size() == magic_enum::enum_count<ExtensionTranslation>());
 #endif
 static_assert(EXTENSION_TRANSLATION_ENGLISH.size() == EXTENSION_TRANSLATION_GERMAN.size());
